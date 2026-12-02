@@ -98,8 +98,7 @@ class WaveContributions(datatables.Contributions):
     def base_query(self, query):
         return super(WaveContributions, self).base_query(query)\
             .join(Variety)\
-            .join(self.aliased_variety)\
-            .distinct()
+            .join(self.aliased_variety)
 
     def col_defs(self):
         return [

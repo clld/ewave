@@ -63,7 +63,7 @@ def main(args):
         )
         m = ed_pattern.match(c['ID'])
         if m:
-            common.Editor(dataset=dataset, contributor=contrib, ord=int(m.group('ord')))
+            DBSession.add(common.Editor(dataset=dataset, contributor=contrib, ord=int(m.group('ord'))))
 
     for fc in args.cldf['featurecategories.csv']:
         data.add(
