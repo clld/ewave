@@ -20,7 +20,7 @@ setup(
     include_package_data=True,
     zip_safe=False,
     install_requires=[
-        'clld>=11.7.0',
+        'clld<13',
         'clldmpg>=4.2',
         'sqlalchemy',
         'waitress',
